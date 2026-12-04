@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment Details - Lawal Qoyyum Food Spot</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 15px;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            font-family: Arial, sans-serif;
+            background-image: url("transfer background.jpg");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+        }
+
+        form {
+            width: 100%;
+            max-width: 450px;
+        }
+
+        #main-container {
+            background-color: aqua;
+            width: 100%;
+            border: 4px solid rgba(243, 9, 48, 0.918);
+            border-radius: 12px;
+            color: red;
+            padding: 25px 15px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            font-size: 26px;
+            margin: 10px 0;
+            word-break: break-word;
+        }
+
+        .account-number {
+            font-size: 32px;
+            letter-spacing: 1px;
+            margin: 15px 0;
+        }
+
+        p {
+            font-size: 24px;
+            font-weight: bold;
+            margin: 15px 0 30px;
+            line-height: 1.5;
+        }
+
+        button {
+            background-color: #d90429;
+            color: white;
+            font-size: 20px;
+            font-weight: bold;
+            border: none;
+            border-radius: 10px;
+            padding: 14px 20px;
+            width: 100%;
+            cursor: pointer;
+            text-transform: capitalize;
+        }
+
+        button:hover {
+            background-color: #b00321;
+        }
+
+        /* Mobile Phone Adjustments */
+        @media (max-width: 480px) {
+            #main-container {
+                padding: 20px 12px;
+            }
+
+            h1 {
+                font-size: 20px;
+            }
+
+            .account-number {
+                font-size: 26px;
+            }
+
+            p {
+                font-size: 19px;
+                margin: 12px 0 24px;
+            }
+
+            button {
+                font-size: 18px;
+                padding: 12px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <form action="index5.html">
+        <div id="main-container"> 
+            <h1><b><u>ACCOUNT DETAILS:</u></b></h1>
+            <h1 class="account-number">7064389802</h1>
+            <p>
+                Lawal AbbdulQoyyum<br>
+                Palmpay
+            </p>
+            <button type="submit" onclick="alert('Your order will be delivered in 30 minutes after the payment is confirmed. If you think there is any delay or you need further information, contact this number: +234 706 438 9802')">
+                I have transferred
+            </button>
+        </div>
+    </form>
+</body>
+</html>
