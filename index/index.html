@@ -1,301 +1,148 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang=en>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lawal Qoyyum Food Spot</title>
-    <style>
-        * {
-            box-sizing: border-box;
-        }
-
-        body {
-            margin: 0;
-            padding: 15px;
-            background-image: url(zbackground\ 3.jpg);
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-            font-family: Arial, sans-serif;
-            color: white;
-        }
-
-        h1 {
-            text-align: center;
-            font-size: 24px;
-            margin: 10px 0 20px;
-            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8);
-        }
-
-        .menu-container {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 15px;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .food-card {
-            border: 3px solid red;
-            border-radius: 8px;
-            background-color: rgba(0, 0, 0, 0.65);
-            padding: 10px;
-            text-align: center;
-            width: 210px;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            overflow: hidden;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
-        }
-
-        .food-card img {
-            width: 100%;
-            height: 180px;
-            object-fit: cover;
-            border-radius: 4px;
-            margin-bottom: 8px;
-        }
-
-        .food-title {
-            font-weight: bold;
-            font-size: 15px;
-            margin-bottom: 4px;
-            text-transform: capitalize;
-        }
-
-        .food-price {
-            color: #ffd700;
-            font-weight: bold;
-            font-size: 14px;
-            margin-bottom: 10px;
-        }
-
-        button {
-            background-color: yellow;
-            color: black;
-            font-weight: bold;
-            border: none;
-            border-radius: 5px;
-            padding: 8px 10px;
-            width: 100%;
-            cursor: pointer;
-            font-size: 13px;
-        }
-
-        button:hover {
-            background-color: #e6c200;
-        }
-
-        .food-card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
-        }
-
-        /* Mobile Phone Adjustments */
-        @media (max-width: 600px) {
-            body {
-                padding: 10px;
-            }
-
-            h1 {
-                font-size: 20px;
-            }
-
-            .menu-container {
-                gap: 10px;
-            }
-
-            /* Fits 2 cards cleanly side-by-side on mobile */
-            .food-card {
-                width: calc(50% - 5px);
-                padding: 8px;
-                border-width: 2px;
-            }
-
-            .food-card img {
-                height: 130px;
-            }
-
-            .food-title {
-                font-size: 13px;
-            }
-
-            .food-price {
-                font-size: 13px;
-            }
-
-            button {
-                padding: 7px 6px;
-                font-size: 12px;
-            }
-        }
-    </style>
+<meta charset=UTF-8>
+<meta name=viewport content="width=device-width, initial-scale=1.0">
+<title>Lawal Qoyyum Food Spot</title>
+<style>*{box-sizing:border-box}body{margin:0;padding:15px;background-image:url(zbackground\ 3.jpg);background-size:cover;background-position:center;background-repeat:no-repeat;background-attachment:fixed;font-family:Arial,sans-serif;color:white}h1{text-align:center;font-size:24px;margin:10px 0 20px;text-shadow:2px 2px 4px rgba(0,0,0,0.8)}.menu-container{display:flex;flex-wrap:wrap;justify-content:center;gap:15px;max-width:1200px;margin:0 auto}.food-card{border:3px solid red;border-radius:8px;background-color:rgba(0,0,0,0.65);padding:10px;text-align:center;width:210px;transition:transform .3s ease,box-shadow .3s ease;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between}.food-card img{width:100%;height:180px;object-fit:cover;border-radius:4px;margin-bottom:8px}.food-title{font-weight:bold;font-size:15px;margin-bottom:4px;text-transform:capitalize}.food-price{color:#ffd700;font-weight:bold;font-size:14px;margin-bottom:10px}button{background-color:yellow;color:black;font-weight:bold;border:0;border-radius:5px;padding:8px 10px;width:100%;cursor:pointer;font-size:13px}button:hover{background-color:#e6c200}.food-card:hover{transform:translateY(-5px);box-shadow:0 8px 20px rgba(0,0,0,0.4)}@media(max-width:600px){body{padding:10px}h1{font-size:20px}.menu-container{gap:10px}.food-card{width:calc(50% - 5px);padding:8px;border-width:2px}.food-card img{height:130px}.food-title{font-size:13px}.food-price{font-size:13px}button{padding:7px 6px;font-size:12px}}</style>
 </head>
 <body>
-    <h1>WELCOME TO LAWAL QOYYUM FOOD SPOT</h1>
-    
-    <form action="index2.html">
-        <div class="menu-container">
-
-            <div class="food-card">
-            <img src="jollof combo.jpg" alt="">
-                <div class="food-title">Jollof combo</div>
-                <div class="food-price">N 3,000</div>
-                <button>click here to buy</button>
-            </div>
-
-            <div class="food-card">
-                <img src="z fried rice.jpg" alt="Fried rice combo">
-                <div class="food-title">Fried rice combo</div>
-                <div class="food-price">N 2,500</div>
-                <button>click here to buy</button>
-            </div>
-
-            <div class="food-card">
-                <img src="spaghetti combo.jpg" alt="Spaghetti combo">
-                <div class="food-title">Spaghetti combo</div>
-                <div class="food-price">N 3,000</div>
-                <button>click here to buy</button>
-            </div>
-
-            <div class="food-card">
-                <img src="zcoconut rice.jpg" alt="Coconut rice combo">
-                <div class="food-title">Coconut rice combo</div>
-                <div class="food-price">N 2,500</div>
-                <button>click here to buy</button>
-            </div>
-
-            <div class="food-card">
-                <img src="sharwama combo.jpg" alt="Sharwama combo">
-                <div class="food-title">Sharwama combo</div>
-                <div class="food-price">N 3,000</div>
-                <button>click here to buy</button>
-            </div>
-
-            <div class="food-card">
-                <img src="z chicken pie.jpg" alt="Chicken pie combo">
-                <div class="food-title">Chicken pie combo</div>
-                <div class="food-price">N 1,300</div>
-                <button>click here to buy</button>
-            </div>
-
-            <div class="food-card">
-                <img src="meat pie combo.jpg" alt="Meat pie combo">
-                <div class="food-title">Meat pie combo</div>
-                <div class="food-price">N 1,000</div>
-                <button>click here to buy</button>
-            </div>
-
-            <div class="food-card">
-                <img src="z big ice cream.jpg" alt="Ice cream">
-                <div class="food-title">Ice cream</div>
-                <div class="food-price">N 4,000</div>
-                <button>click here to buy</button>
-            </div>
-
-            <div class="food-card">
-                <img src="scotch egg.jpg" alt="Scotch egg">
-                <div class="food-title">Scotch egg</div>
-                <div class="food-price">N 800</div>
-                <button>click here to buy</button>
-            </div>    
-
-            <div class="food-card">
-                <img src="z donut.jpg" alt="Donut">
-                <div class="food-title">Donut</div>
-                <div class="food-price">N 800 per one</div>
-                <button>click here to buy</button>
-            </div>    
-
-            <div class="food-card">
-                <img src="milky donut.jpg" alt="Milky Donut">
-                <div class="food-title">Milky Donut</div>
-                <div class="food-price">N 1,500 per one</div>
-                <button>click here to buy</button>
-            </div>    
-
-            <div class="food-card">
-                <img src="z burger .jpg" alt="Burger">
-                <div class="food-title">Burger</div>
-                <div class="food-price">N 3,500 per one</div>
-                <button>click here to buy</button>
-            </div>    
-
-            <div class="food-card">
-                <img src="z chocolate.jpg" alt="Ice cream chocolate">
-                <div class="food-title">Ice cream chocolate</div>
-                <div class="food-price">N 2,500</div>
-                <button>click here to buy</button>
-            </div>   
-
-            <div class="food-card">
-                <img src="white rice.jpg" alt="White rice and stew">
-                <div class="food-title">White rice and stew</div>
-                <div class="food-price">N 4,500</div>
-                <button>click here to buy</button>
-            </div>   
-
-            <div class="food-card">
-                <img src="z icream.jpg" alt="Medium ice cream">
-                <div class="food-title">Medium ice cream</div>
-                <div class="food-price">N 1,500</div>
-                <button>click here to buy</button>
-            </div>   
-
-            <div class="food-card">
-                <img src="zamala.jpg" alt="Amala and beef">
-                <div class="food-title">Amala and beef</div>
-                <div class="food-price">N 2,500</div>
-                <button>click here to buy</button>
-            </div>   
-
-            <div class="food-card">
-                <img src="ofada.jpg" alt="Ofada and assorted">
-                <div class="food-title">Ofada and assorted</div>
-                <div class="food-price">N 4,500</div>
-                <button>click here to buy</button>
-            </div>   
-
-            <div class="food-card">
-                <img src="ofe nsala soup.jpg" alt="Ofe nsala and fufu">
-                <div class="food-title">Ofe nsala and fufu</div>
-                <div class="food-price">N 3,000</div>
-                <button>click here to buy</button>
-            </div>   
-
-            <div class="food-card">
-                <img src="MAGNET VEGETABLE.jpg" alt="Pounded yam and vegetable soup">
-                <div class="food-title">Pounded yam and vegetable soup</div>
-                <div class="food-price">N 4,000</div>
-                <button>click here to buy</button>
-            </div>  
-            
-            <div class="food-card">
-                <img src="parfait.jpg" alt="Parfait">
-                <div class="food-title">Parfait</div>
-                <div class="food-price">N 3,200</div>
-                <button>click here to buy</button>
-            </div>
-
-            <div class="food-card">
-                <img src="semo.jpg" alt="Semo and egusi soup">
-                <div class="food-title">Semo and egusi soup with assorted meat</div>
-                <div class="food-price">N 2,500</div>
-                <button>click here to buy</button>
-            </div>
-
-            <div class="food-card">
-                <img src="z chicken and chips.jpg" alt="Chicken and chips">
-                <div class="food-title">Chicken and chips</div>
-                <div class="food-price">N 4,500</div>
-                <button>click here to buy</button>
-            </div>
-
-        </div>
-    </form>
-
+<h1>WELCOME TO LAWAL QOYYUM FOOD SPOT</h1>
+<form action=index2.html>
+<div class=menu-container>
+<div class=food-card>
+<img src="jollof combo.jpg" alt>
+<div class=food-title>Jollof combo</div>
+<div class=food-price>N 3,000</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src=zfriedrice.jpg alt="Fried rice combo">
+<div class=food-title>Fried rice combo</div>
+<div class=food-price>N 2,500</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src=spaghetti.jpg alt="Spaghetti combo">
+<div class=food-title>Spaghetti combo</div>
+<div class=food-price>N 3,000</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src="zcoconut rice.jpg" alt="Coconut rice combo">
+<div class=food-title>Coconut rice combo</div>
+<div class=food-price>N 2,500</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src=sharwama.jpg alt="Sharwama combo">
+<div class=food-title>Sharwama combo</div>
+<div class=food-price>N 3,000</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src="z chicken pie.jpg" alt="Chicken pie combo">
+<div class=food-title>Chicken pie combo</div>
+<div class=food-price>N 1,300</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src=meatpie.jpg alt="Meat pie combo">
+<div class=food-title>Meat pie combo</div>
+<div class=food-price>N 1,000</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src="z ice cream.jpg" alt="Ice cream">
+<div class=food-title>Ice cream</div>
+<div class=food-price>N 4,000</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src="scotch egg.jpg" alt="Scotch egg">
+<div class=food-title>Scotch egg</div>
+<div class=food-price>N 800</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src="z donut.jpg" alt=Donut>
+<div class=food-title>Donut</div>
+<div class=food-price>N 800 per one</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src="milky doughnut.jpg" alt="Milky Donut">
+<div class=food-title>Milky Donut</div>
+<div class=food-price>N 1,500 per one</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src=zburger.jpg alt=Burger>
+<div class=food-title>Burger</div>
+<div class=food-price>N 3,500 per one</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src="z chocolate.jpg" alt="Ice cream chocolate">
+<div class=food-title>Ice cream chocolate</div>
+<div class=food-price>N 2,500</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src="white rice.jpg" alt="White rice and stew">
+<div class=food-title>White rice and stew</div>
+<div class=food-price>N 4,500</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src="zicecream medium.jpg" alt="Medium ice cream">
+<div class=food-title>Medium ice cream</div>
+<div class=food-price>N 1,500</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src=zamala.jpg alt="Amala and beef">
+<div class=food-title>Amala and beef</div>
+<div class=food-price>N 2,500</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src="ofada rice.jpg" alt="Ofada and assorted">
+<div class=food-title>Ofada and assorted</div>
+<div class=food-price>N 4,500</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src="ofe n sala soup.jpg" alt="Ofe nsala and fufu">
+<div class=food-title>Ofe nsala and fufu</div>
+<div class=food-price>N 3,000</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src="MAGNET VEGETABLE.jpg" alt="Pounded yam and vegetable soup">
+<div class=food-title>Pounded yam and vegetable soup</div>
+<div class=food-price>N 4,000</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src=parfait.jpg alt=Parfait>
+<div class=food-title>Parfait</div>
+<div class=food-price>N 3,200</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src=semo.jpg alt="Semo and egusi soup">
+<div class=food-title>Semo and egusi soup with assorted meat</div>
+<div class=food-price>N 2,500</div>
+<button>click here to buy</button>
+</div>
+<div class=food-card>
+<img src="zchicken and chips.jpg" alt="Chicken and chips">
+<div class=food-title>Chicken and chips</div>
+<div class=food-price>N 4,500</div>
+<button>click here to buy</button>
+</div>
+</div>
+</form>
 </body>
 </html>
